@@ -1,0 +1,6 @@
+jeg har laget en brus automat som inneholder 10 produkter som man kan kjøpe jeg lagde 
+liste på produktene og hvor mye hver produkt koster.
+jeg har brukt chatgpt til å lese gjennom forskjellige koder og måter man kan få dette til på. 
+jeg har også brukt w3schools.com
+
+
